@@ -28,8 +28,9 @@ const translations = {
     // About Section
     'about.title': 'About Lelis Painting LLC',
     'about.subtitle': 'Family Business, Professional Results',
-    'about.description': 'Even though we are a small business, we take great pride in delivering high-quality, honest, and detail-oriented work. We serve both residential and commercial clients who are looking for professional results with a personal touch.',
+    'about.description': 'We are a family-owned business newly established in Sarasota, Florida. Originally from Massachusetts, we bring over 12 years of experience in residential and commercial painting. Our work has been widely recognized for its quality, attention to detail, and professionalism, earning us an excellent reputation throughout the Boston area. We now proudly serve Sarasota, Bradenton, Venice, North Port, Lakewood Ranch, St. Pete, and Fort Myers.',
     'about.owner': 'Marcio Lelis - Owner & Lead Painter',
+    'about.owner.description': 'Even though we are a small business, we take great pride in delivering high-quality, honest, and detail-oriented work. We serve both residential and commercial clients who are looking for professional results with a personal touch.',
     'about.experience': 'Years of Experience',
     'about.projects': 'Projects Completed',
     'about.satisfaction': 'Customer Satisfaction',
@@ -83,8 +84,19 @@ const translations = {
     'contact.form.submit': 'Send Message',
     'contact.info.title': 'Contact Information',
     'contact.info.address': 'Sarasota, Florida',
+    'contact.info.hours': 'Business Hours',
+    'contact.info.weekdays': 'Monday - Friday: 8am to 5pm',
+    'contact.info.saturday': 'Saturday: 9am to 5pm',
+    'contact.info.sunday': 'Sunday: Closed',
     'contact.whatsapp': 'Message on WhatsApp',
     
+    // Testimonials Section
+    'testimonials.title': 'Client Testimonials',
+    'testimonials.subtitle': 'What Our Clients Say About Us',
+    'testimonials.stats.satisfaction': 'Satisfaction Rate',
+    'testimonials.stats.projects': 'Projects Completed',
+    'testimonials.stats.experience': 'Years of Experience',
+
     // Footer
     'footer.rights': 'All rights reserved.',
     'footer.slogan': 'Quality Painting Services in Sarasota'
@@ -106,8 +118,9 @@ const translations = {
     // About Section
     'about.title': 'Sobre a Lelis Painting LLC',
     'about.subtitle': 'Empresa Familiar, Resultados Profissionais',
-    'about.description': 'Embora sejamos uma pequena empresa, temos muito orgulho em entregar trabalho de alta qualidade, honesto e com atenção aos detalhes. Atendemos clientes residenciais e comerciais que buscam resultados profissionais com toque pessoal.',
+    'about.description': 'Somos uma empresa familiar recém-estabelecida em Sarasota, Flórida. Originalmente de Massachusetts, trazemos mais de 12 anos de experiência em pintura residencial e comercial. Nosso trabalho foi amplamente reconhecido por sua qualidade, atenção aos detalhes e profissionalismo, conquistando uma excelente reputação em toda a região de Boston. Agora atendemos com orgulho Sarasota, Bradenton, Venice, North Port, Lakewood Ranch, St. Pete e Fort Myers.',
     'about.owner': 'Marcio Lelis - Proprietário e Pintor Principal',
+    'about.owner.description': 'Mesmo sendo uma pequena empresa, temos orgulho em entregar um trabalho de alta qualidade, honesto e detalhista. Atendemos clientes residenciais e comerciais que buscam resultados profissionais com um toque pessoal.',
     'about.experience': 'Anos de Experiência',
     'about.projects': 'Projetos Concluídos',
     'about.satisfaction': 'Satisfação do Cliente',
@@ -161,8 +174,19 @@ const translations = {
     'contact.form.submit': 'Enviar Mensagem',
     'contact.info.title': 'Informações de Contato',
     'contact.info.address': 'Sarasota, Florida',
+    'contact.info.hours': 'Horário de Funcionamento',
+    'contact.info.weekdays': 'Segunda a Sexta: 8h às 17h',
+    'contact.info.saturday': 'Sábado: 9h às 17h',
+    'contact.info.sunday': 'Domingo: Fechado',
     'contact.whatsapp': 'Mensagem no WhatsApp',
     
+    // Testimonials Section
+    'testimonials.title': 'Depoimentos de Clientes',
+    'testimonials.subtitle': 'O Que Nossos Clientes Dizem',
+    'testimonials.stats.satisfaction': 'Taxa de Satisfação',
+    'testimonials.stats.projects': 'Projetos Concluídos',
+    'testimonials.stats.experience': 'Anos de Experiência',
+
     // Footer
     'footer.rights': 'Todos os direitos reservados.',
     'footer.slogan': 'Serviços de Pintura de Qualidade em Sarasota'
@@ -186,6 +210,7 @@ const translations = {
     'about.subtitle': 'Empresa Familiar, Resultados Profesionales',
     'about.description': 'Aunque somos una pequeña empresa, nos enorgullecemos de entregar trabajo de alta calidad, honesto y orientado a los detalles. Servimos a clientes residenciales y comerciales que buscan resultados profesionales con toque personal.',
     'about.owner': 'Marcio Lelis - Propietario y Pintor Principal',
+    'about.owner.description': 'Aunque somos una pequeña empresa, nos enorgullecemos de entregar un trabajo de alta calidad, honesto y detallista. Atendemos a clientes residenciales y comerciales que buscan resultados profesionales con un toque personal.',
     'about.experience': 'Años de Experiencia',
     'about.projects': 'Proyectos Completados',
     'about.satisfaction': 'Satisfacción del Cliente',
@@ -239,8 +264,19 @@ const translations = {
     'contact.form.submit': 'Enviar Mensaje',
     'contact.info.title': 'Información de Contacto',
     'contact.info.address': 'Sarasota, Florida',
+    'contact.info.hours': 'Horario de Atención',
+    'contact.info.weekdays': 'Lunes a Viernes: 8am a 5pm',
+    'contact.info.saturday': 'Sábado: 9am a 5pm',
+    'contact.info.sunday': 'Domingo: Cerrado',
     'contact.whatsapp': 'Mensaje en WhatsApp',
     
+    // Testimonials Section
+    'testimonials.title': 'Testimonios de Clientes',
+    'testimonials.subtitle': 'Lo Que Dicen Nuestros Clientes',
+    'testimonials.stats.satisfaction': 'Tasa de Satisfacción',
+    'testimonials.stats.projects': 'Proyectos Completados',
+    'testimonials.stats.experience': 'Años de Experiencia',
+
     // Footer
     'footer.rights': 'Todos los derechos reservados.',
     'footer.slogan': 'Servicios de Pintura de Calidad en Sarasota'

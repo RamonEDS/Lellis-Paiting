@@ -9,15 +9,21 @@ export const Hero = () => {
   const [isDialogOpen, setIsDialogOpen] = useState(false);
 
   const handleWhatsApp = () => {
-    const phone = "15082157090";
+    const phone = "15085966245";
     const message = encodeURIComponent("Hello! I'm interested in your painting services. Could you provide me with more information?");
     window.open(`https://wa.me/${phone}?text=${message}`, '_blank');
     setIsDialogOpen(false);
   };
 
+  const [isCallDialogOpen, setIsCallDialogOpen] = useState(false);
+
   const handleCall = () => {
-    window.location.href = "tel:+15082157090";
-    setIsDialogOpen(false);
+    setIsCallDialogOpen(true);
+  };
+
+  const handleCallNumber = (number: string) => {
+    window.location.href = `tel:+1${number.replace(/\D/g, '')}`;
+    setIsCallDialogOpen(false);
   };
 
   const handleEmail = () => {
@@ -88,7 +94,11 @@ export const Hero = () => {
                     <MessageSquare className="h-5 w-5 text-white" />
                     <div className="text-left">
                       <div className="font-semibold text-white">Send SMS</div>
-                      <div className="text-sm text-white/80">(508) 215-7090</div>
+                      <div className="text-sm text-white/80">
+                        (508) 215-7090
+                        <br />
+                        (508) 596-6245
+                      </div>
                     </div>
                   </Button>
                   
@@ -99,40 +109,84 @@ export const Hero = () => {
                     <MessageSquare className="h-5 w-5 text-white" />
                     <div className="text-left">
                       <div className="font-semibold text-white">WhatsApp</div>
-                      <div className="text-sm text-white/80">(508) 215-7090</div>
+                      <div className="text-sm text-white/80">
+                        (508) 215-7090
+                        <br />
+                        (508) 596-6245
+                      </div>
                     </div>
                   </Button>
                   
                   <Button 
                     onClick={handleCall}
-                    className="flex items-center justify-start gap-3 p-4 h-auto bg-blue-600 hover:bg-blue-700"
+                    className="flex items-center justify-start gap-3 p-4 h-auto bg-[#1e3a5f] hover:bg-[#15293f]"
                   >
                     <Phone className="h-5 w-5 text-white" />
                     <div className="text-left">
                       <div className="font-semibold text-white">Call Now</div>
-                      <div className="text-sm text-white/80">(508) 215-7090</div>
+                      <div className="text-sm text-white/80">
+                        (508) 215-7090
+                        <br />
+                        (508) 596-6245
+                      </div>
                     </div>
                   </Button>
                 </div>
               </DialogContent>
             </Dialog>
             
-            <Button 
-              size="lg" 
-              variant="outline-blue" 
-              onClick={handleCall}
-              className="gap-2 text-lg px-8 py-6"
-            >
-              <Phone className="h-5 w-5 text-white" />
-              {t('hero.call')}
-            </Button>
+            <Dialog open={isCallDialogOpen} onOpenChange={setIsCallDialogOpen}>
+              <DialogTrigger asChild>
+                <Button 
+                  size="lg" 
+                  variant="outline-blue" 
+                  className="gap-2 text-lg px-8 py-6"
+                >
+                  <Phone className="h-5 w-5 text-white" />
+                  {t('hero.call')}
+                </Button>
+              </DialogTrigger>
+              <DialogContent className="sm:max-w-md">
+                <DialogHeader>
+                  <DialogTitle className="text-center mb-4">Choose a number to call</DialogTitle>
+                </DialogHeader>
+                <div className="grid grid-cols-1 gap-3">
+                  <Button 
+                    onClick={() => handleCallNumber("508-215-7090")}
+                    className="flex items-center justify-start gap-3 p-4 h-auto bg-[#1e3a5f] hover:bg-[#15293f]"
+                  >
+                    <Phone className="h-5 w-5 text-white" />
+                    <div className="text-left">
+                      <div className="font-semibold text-white">Call</div>
+                      <div className="text-sm text-white/80">(508) 215-7090</div>
+                    </div>
+                  </Button>
+                  
+                  <Button 
+                    onClick={() => handleCallNumber("508-596-6245")}
+                    className="flex items-center justify-start gap-3 p-4 h-auto bg-[#1e3a5f] hover:bg-[#15293f]"
+                  >
+                    <Phone className="h-5 w-5 text-white" />
+                    <div className="text-left">
+                      <div className="font-semibold text-white">Call</div>
+                      <div className="text-sm text-white/80">(508) 596-6245</div>
+                    </div>
+                  </Button>
+                </div>
+              </DialogContent>
+            </Dialog>
           </div>
 
           {/* Contact Info */}
           <div className="mt-12 flex flex-col sm:flex-row gap-6 justify-center items-center text-primary-foreground/80">
-            <div className="flex items-center gap-2">
-              <Phone className="h-4 w-4 text-white" />
-              <span>(508) 215-7090</span>
+            <div className="flex flex-col items-start gap-1">
+              <div className="flex items-center gap-2">
+                <Phone className="h-4 w-4 text-white" />
+                <span>(508) 215-7090</span>
+              </div>
+              <div className="flex items-center gap-2 ml-6">
+                <span>(508) 596-6245</span>
+              </div>
             </div>
             <div className="hidden sm:block w-1 h-4 bg-primary-foreground/30 rounded-full"></div>
             <div className="flex items-center gap-2">

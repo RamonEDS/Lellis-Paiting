@@ -1,11 +1,19 @@
 import { useState } from "react";
 import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { LanguageSelector } from "./LanguageSelector";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 export const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isCallDialogOpen, setIsCallDialogOpen] = useState(false);
+
+  const handleCallNumber = (number: string) => {
+    window.location.href = `tel:+1${number.replace(/\D/g, '')}`;
+    setIsCallDialogOpen(false);
+    setIsMenuOpen(false);
+  };
   const { language, setLanguage, t } = useLanguage();
 
   const navItems = [
@@ -48,10 +56,42 @@ export const Header = () => {
               currentLanguage={language} 
               onLanguageChange={setLanguage} 
             />
-            <Button className="gap-2 bg-gradient-to-r from-primary to-primary-soft hover:shadow-lg transition-all duration-300">
-              <Phone className="h-4 w-4 text-white" />
-              {t('hero.call')}
-            </Button>
+            <Dialog open={isCallDialogOpen} onOpenChange={setIsCallDialogOpen}>
+              <DialogTrigger asChild>
+                <Button className="gap-2 bg-gradient-to-r from-primary to-primary-soft hover:shadow-lg transition-all duration-300">
+                  <Phone className="h-4 w-4 text-white" />
+                  {t('hero.call')}
+                </Button>
+              </DialogTrigger>
+              <DialogContent className="sm:max-w-md">
+                <DialogHeader>
+                  <DialogTitle className="text-center mb-4">Choose a number to call</DialogTitle>
+                </DialogHeader>
+                <div className="grid grid-cols-1 gap-3">
+                  <Button 
+                    onClick={() => handleCallNumber("508-215-7090")}
+                    className="flex items-center justify-start gap-3 p-4 h-auto bg-[#1e3a5f] hover:bg-[#15293f]"
+                  >
+                    <Phone className="h-5 w-5 text-white" />
+                    <div className="text-left">
+                      <div className="font-semibold text-white">Call</div>
+                      <div className="text-sm text-white/80">(508) 215-7090</div>
+                    </div>
+                  </Button>
+                  
+                  <Button 
+                    onClick={() => handleCallNumber("508-596-6245")}
+                    className="flex items-center justify-start gap-3 p-4 h-auto bg-[#1e3a5f] hover:bg-[#15293f]"
+                  >
+                    <Phone className="h-5 w-5 text-white" />
+                    <div className="text-left">
+                      <div className="font-semibold text-white">Call</div>
+                      <div className="text-sm text-white/80">(508) 596-6245</div>
+                    </div>
+                  </Button>
+                </div>
+              </DialogContent>
+            </Dialog>
           </div>
 
           {/* Mobile menu button */}
@@ -84,10 +124,42 @@ export const Header = () => {
                   {item.label}
                 </a>
               ))}
-              <Button className="gap-2 bg-gradient-to-r from-primary to-primary-soft mt-4">
-                <Phone className="h-4 w-4 text-white" />
-                {t('hero.call')}
-              </Button>
+              <Dialog open={isCallDialogOpen} onOpenChange={setIsCallDialogOpen}>
+                <DialogTrigger asChild>
+                  <Button className="gap-2 bg-gradient-to-r from-primary to-primary-soft mt-4">
+                    <Phone className="h-4 w-4 text-white" />
+                    {t('hero.call')}
+                  </Button>
+                </DialogTrigger>
+                <DialogContent className="sm:max-w-md">
+                  <DialogHeader>
+                    <DialogTitle className="text-center mb-4">Choose a number to call</DialogTitle>
+                  </DialogHeader>
+                  <div className="grid grid-cols-1 gap-3">
+                    <Button 
+                      onClick={() => handleCallNumber("508-215-7090")}
+                      className="flex items-center justify-start gap-3 p-4 h-auto bg-[#1e3a5f] hover:bg-[#15293f]"
+                    >
+                      <Phone className="h-5 w-5 text-white" />
+                      <div className="text-left">
+                        <div className="font-semibold text-white">Call</div>
+                        <div className="text-sm text-white/80">(508) 215-7090</div>
+                      </div>
+                    </Button>
+                    
+                    <Button 
+                      onClick={() => handleCallNumber("508-596-6245")}
+                      className="flex items-center justify-start gap-3 p-4 h-auto bg-[#1e3a5f] hover:bg-[#15293f]"
+                    >
+                      <Phone className="h-5 w-5 text-white" />
+                      <div className="text-left">
+                        <div className="font-semibold text-white">Call</div>
+                        <div className="text-sm text-white/80">(508) 596-6245</div>
+                      </div>
+                    </Button>
+                  </div>
+                </DialogContent>
+              </Dialog>
             </nav>
           </div>
         )}

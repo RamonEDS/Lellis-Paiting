@@ -1,6 +1,7 @@
 import { useState } from "react";
-import { Phone, Mail, MapPin, Send, MessageCircle, Instagram, MessageSquare } from "lucide-react";
+import { Phone, Mail, MapPin, Send, MessageCircle, Instagram, MessageSquare, Clock } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -11,6 +12,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 export const Contact = () => {
   const { t } = useLanguage();
   const { toast } = useToast();
+  const [isCallDialogOpen, setIsCallDialogOpen] = useState(false);
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -37,12 +39,13 @@ export const Contact = () => {
   };
 
   const handleWhatsApp = () => {
-    const phone = "15082157090";
+    const phone = "15085966245";
     const message = encodeURIComponent(`Hello! I'm interested in your painting services.\n\nName: ${formData.name}\nService: ${formData.service || 'General inquiry'}\nMessage: ${formData.message || 'Please contact me for more information.'}`);
     window.open(`https://wa.me/${phone}?text=${message}`, '_blank');
   };
 
   const handleSMS = () => {
+    // Usando o primeiro número como padrão
     const phone = "15082157090";
     const message = encodeURIComponent(`Hello! I'm interested in your painting services.\n\nName: ${formData.name}\nService: ${formData.service || 'General inquiry'}\nMessage: ${formData.message || 'Please contact me for more information.'}`);
     window.location.href = `sms:+${phone}?&body=${message}`;
@@ -215,18 +218,67 @@ export const Contact = () => {
                       <p className="text-muted-foreground">@lelispaintingllc</p>
                     </div>
                   </div>
+
+                  <div className="flex items-center space-x-4">
+                    <div className="w-12 h-12 bg-gradient-to-br from-primary/20 to-accent/20 rounded-lg flex items-center justify-center">
+                      <Clock className="h-6 w-6 text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-foreground">{t('contact.info.hours')}</h4>
+                      <p className="text-muted-foreground">{t('contact.info.weekdays')}</p>
+                      <p className="text-muted-foreground">{t('contact.info.saturday')}</p>
+                      <p className="text-muted-foreground">{t('contact.info.sunday')}</p>
+                    </div>
+                  </div>
                 </CardContent>
               </Card>
 
               {/* Quick Action Buttons */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <Button 
-                  onClick={() => window.location.href = "tel:+15082157090"}
-                  className="bg-gradient-to-r from-primary to-primary-soft hover:shadow-lg gap-2 h-14"
-                >
-                  <Phone className="h-5 w-5" />
-                  Call Now
-                </Button>
+                <Dialog open={isCallDialogOpen} onOpenChange={setIsCallDialogOpen}>
+                  <DialogTrigger asChild>
+                    <Button 
+                      className="bg-gradient-to-r from-primary to-primary-soft hover:shadow-lg gap-2 h-14"
+                    >
+                      <Phone className="h-5 w-5" />
+                      Call Now
+                    </Button>
+                  </DialogTrigger>
+                  <DialogContent className="sm:max-w-md">
+                    <DialogHeader>
+                      <DialogTitle className="text-center mb-4">Choose a number to call</DialogTitle>
+                    </DialogHeader>
+                    <div className="grid grid-cols-1 gap-3">
+                      <Button 
+                        onClick={() => {
+                          window.location.href = "tel:+15082157090";
+                          setIsCallDialogOpen(false);
+                        }}
+                        className="flex items-center justify-start gap-3 p-4 h-auto bg-[#1e3a5f] hover:bg-[#15293f]"
+                      >
+                        <Phone className="h-5 w-5 text-white" />
+                        <div className="text-left">
+                          <div className="font-semibold text-white">Call</div>
+                          <div className="text-sm text-white/80">(508) 215-7090</div>
+                        </div>
+                      </Button>
+                      
+                      <Button 
+                        onClick={() => {
+                          window.location.href = "tel:+15085966245";
+                          setIsCallDialogOpen(false);
+                        }}
+                        className="flex items-center justify-start gap-3 p-4 h-auto bg-[#1e3a5f] hover:bg-[#15293f]"
+                      >
+                        <Phone className="h-5 w-5 text-white" />
+                        <div className="text-left">
+                          <div className="font-semibold text-white">Call</div>
+                          <div className="text-sm text-white/80">(508) 596-6245</div>
+                        </div>
+                      </Button>
+                    </div>
+                  </DialogContent>
+                </Dialog>
                 <Button 
                   onClick={handleWhatsApp}
                   className="bg-gradient-to-r from-accent to-accent-soft hover:shadow-lg gap-2 h-14"

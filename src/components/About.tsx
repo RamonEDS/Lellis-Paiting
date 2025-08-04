@@ -5,7 +5,7 @@ export const About = () => {
   const { t } = useLanguage();
 
   const stats = [
-    { icon: Clock, number: "10+", label: t('about.experience') },
+    { icon: Clock, number: "12+", label: t('about.experience') },
     { icon: CheckCircle, number: "500+", label: t('about.projects') },
     { icon: Award, number: "100%", label: t('about.satisfaction') },
   ];
@@ -76,14 +76,16 @@ export const About = () => {
                   {t('about.owner')}
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  {t('about.description')}
+                  {t('about.owner.description')}
                 </p>
               </div>
               <div className="flex justify-center">
-                <div className="w-48 h-48 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full flex items-center justify-center">
-                  <div className="w-40 h-40 bg-gradient-to-br from-primary to-primary-glow rounded-full flex items-center justify-center">
-                    <span className="text-4xl font-bold text-primary-foreground">ML</span>
-                  </div>
+                <div className="w-48 h-48 rounded-full overflow-hidden">
+                  <img 
+                    src="/lovable-uploads/Foto.jpeg" 
+                    alt="Marcio Lelis" 
+                    className="w-full h-full object-cover"
+                  />
                 </div>
               </div>
             </div>

@@ -5,6 +5,7 @@ import { Services } from "@/components/Services";
 import { Gallery } from "@/components/Gallery";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
+import { Testimonials } from "@/components/Testimonials";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 const Index = () => {
@@ -15,6 +16,7 @@ const Index = () => {
       <About />
       <Services />
       <Gallery />
+      <Testimonials />
       <Contact />
       <Footer />
       <WhatsAppButton />

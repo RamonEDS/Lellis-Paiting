@@ -52,9 +52,14 @@ export const Footer = () => {
             <div>
               <h4 className="text-lg font-semibold mb-4">Contact Info</h4>
               <div className="space-y-3">
-                <div className="flex items-center space-x-3">
-                  <Phone className="h-4 w-4 text-white" />
-                  <span className="text-secondary-foreground/80">(508) 215-7090</span>
+                <div className="flex flex-col space-y-1">
+                  <div className="flex items-center space-x-3">
+                    <Phone className="h-4 w-4 text-white" />
+                    <span className="text-secondary-foreground/80">(508) 215-7090</span>
+                  </div>
+                  <div className="flex items-center space-x-3 ml-7">
+                    <span className="text-secondary-foreground/80">(508) 596-6245</span>
+                  </div>
                 </div>
                 <div className="flex items-center space-x-3">
                   <Mail className="h-4 w-4 text-white" />
