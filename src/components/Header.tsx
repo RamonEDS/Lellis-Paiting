@@ -31,7 +31,7 @@ export const Header = () => {
           {/* Logo */}
           <div className="flex items-center space-x-3">
             <img 
-              src="/lovable-uploads/89c177e8-bf7f-4fe1-90bd-38091a3ff22b.png" 
+              src="/lovable-uploads/3265d219-0db0-4174-a27d-c76ce34be2cf.png" 
               alt="Lelis Painting LLC Logo" 
               className="h-10 w-auto"
             />

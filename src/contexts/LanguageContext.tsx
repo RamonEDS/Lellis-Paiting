@@ -28,7 +28,7 @@ const translations = {
     // About Section
     'about.title': 'About Lelis Painting LLC',
     'about.subtitle': 'Family Business, Professional Results',
-    'about.description': 'We are a family-owned business newly established in Sarasota, Florida. Originally from Massachusetts, we bring over 12 years of experience in residential and commercial painting. Our work has been widely recognized for its quality, attention to detail, and professionalism, earning us an excellent reputation throughout the Boston area. We now proudly serve Sarasota, Bradenton, Venice, North Port, Lakewood Ranch, St. Pete, and Fort Myers.',
+    'about.description': 'We are a family-owned business newly established in Sarasota, Florida. Originally from Massachusetts, we bring over 12 years of experience in residential and commercial painting. Our work has been widely recognized for its quality, attention to detail, and professionalism, earning us an excellent reputation throughout the Boston area. 📍We proudly serve Sarasota and surrounding areas: Bradenton, Venice, Lakewood Ranch, Siesta Key, Osprey, Nokomis, Englewood, North Port & more!',
     'about.owner': 'Marcio Lelis - Owner & Lead Painter',
     'about.owner.description': 'Even though we are a small business, we take great pride in delivering high-quality, honest, and detail-oriented work. We serve both residential and commercial clients who are looking for professional results with a personal touch.',
     'about.experience': 'Years of Experience',
@@ -118,7 +118,7 @@ const translations = {
     // About Section
     'about.title': 'Sobre a Lelis Painting LLC',
     'about.subtitle': 'Empresa Familiar, Resultados Profissionais',
-    'about.description': 'Somos uma empresa familiar recém-estabelecida em Sarasota, Flórida. Originalmente de Massachusetts, trazemos mais de 12 anos de experiência em pintura residencial e comercial. Nosso trabalho foi amplamente reconhecido por sua qualidade, atenção aos detalhes e profissionalismo, conquistando uma excelente reputação em toda a região de Boston. Agora atendemos com orgulho Sarasota, Bradenton, Venice, North Port, Lakewood Ranch, St. Pete e Fort Myers.',
+    'about.description': 'Somos uma empresa familiar recém-estabelecida em Sarasota, Flórida. Originalmente de Massachusetts, trazemos mais de 12 anos de experiência em pintura residencial e comercial. Nosso trabalho foi amplamente reconhecido por sua qualidade, atenção aos detalhes e profissionalismo, conquistando uma excelente reputação em toda a região de Boston. 📍Atendemos com orgulho Sarasota e região: Bradenton, Venice, Lakewood Ranch, Siesta Key, Osprey, Nokomis, Englewood, North Port e mais!',
     'about.owner': 'Marcio Lelis - Proprietário e Pintor Principal',
     'about.owner.description': 'Mesmo sendo uma pequena empresa, temos orgulho em entregar um trabalho de alta qualidade, honesto e detalhista. Atendemos clientes residenciais e comerciais que buscam resultados profissionais com um toque pessoal.',
     'about.experience': 'Anos de Experiência',
@@ -208,7 +208,7 @@ const translations = {
     // About Section
     'about.title': 'Acerca de Lelis Painting LLC',
     'about.subtitle': 'Empresa Familiar, Resultados Profesionales',
-    'about.description': 'Aunque somos una pequeña empresa, nos enorgullecemos de entregar trabajo de alta calidad, honesto y orientado a los detalles. Servimos a clientes residenciales y comerciales que buscan resultados profesionales con toque personal.',
+    'about.description': 'Somos una empresa familiar recién establecida en Sarasota, Florida. Originalmente de Massachusetts, traemos más de 12 años de experiencia en pintura residencial y comercial. Nuestro trabajo ha sido ampliamente reconocido por su calidad, atención al detalle y profesionalismo, ganándonos una excelente reputación en toda el área de Boston. 📍Servimos con orgullo a Sarasota y áreas circundantes: Bradenton, Venice, Lakewood Ranch, Siesta Key, Osprey, Nokomis, Englewood, North Port ¡y más!',
     'about.owner': 'Marcio Lelis - Propietario y Pintor Principal',
     'about.owner.description': 'Aunque somos una pequeña empresa, nos enorgullecemos de entregar un trabajo de alta calidad, honesto y detallista. Atendemos a clientes residenciales y comerciales que buscan resultados profesionales con un toque personal.',
     'about.experience': 'Años de Experiencia',
